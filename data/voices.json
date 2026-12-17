@@ -1,0 +1,225 @@
+{
+  "engines": [
+    {
+      "id": "kokoro",
+      "label": "本地 Kokoro",
+      "short": "离线 · 音质最好",
+      "description": "Kokoro-82M 本地 ONNX 模型，Apache-2.0，断网也能用；首次加载约 3 秒，合成速度约为实时的 1/2（长文本需要等一会儿）。",
+      "offline": true,
+      "quality": 5,
+      "speed": 2,
+      "recommended": true
+    },
+    {
+      "id": "edge",
+      "label": "Edge 免费语音",
+      "short": "联网 · 速度快",
+      "description": "微软 Edge 的免费神经语音，无需 API Key，接近真人播报；需要联网，不上传文本以外的任何数据。",
+      "offline": false,
+      "quality": 5,
+      "speed": 1,
+      "recommended": false
+    },
+    {
+      "id": "say",
+      "label": "macOS 系统语音",
+      "short": "本地 · 即时",
+      "description": "macOS 自带语音（Samantha 等），零等待、完全离线，适合快速试听；音质不如前两者自然。",
+      "offline": true,
+      "quality": 2,
+      "speed": 0,
+      "recommended": false
+    }
+  ],
+  "voices": [
+    {
+      "id": "af_heart",
+      "engine": "kokoro",
+      "label": "Heart",
+      "gender": "female",
+      "description": "温暖自然，最适合跟读",
+      "recommended": true
+    },
+    {
+      "id": "af_bella",
+      "engine": "kokoro",
+      "label": "Bella",
+      "gender": "female",
+      "description": "明亮有活力，偏年轻"
+    },
+    {
+      "id": "af_nicole",
+      "label": "Nicole",
+      "engine": "kokoro",
+      "gender": "female",
+      "description": "轻柔低语，适合精听"
+    },
+    {
+      "id": "af_sarah",
+      "label": "Sarah",
+      "engine": "kokoro",
+      "gender": "female",
+      "description": "清晰播报，像新闻主播"
+    },
+    {
+      "id": "af_sky",
+      "label": "Sky",
+      "engine": "kokoro",
+      "gender": "female",
+      "description": "轻快俏皮，语感活泼"
+    },
+    {
+      "id": "af_aoede",
+      "label": "Aoede",
+      "engine": "kokoro",
+      "gender": "female",
+      "description": "成熟稳重，叙述感强"
+    },
+    {
+      "id": "am_michael",
+      "label": "Michael",
+      "engine": "kokoro",
+      "gender": "male",
+      "description": "低沉稳重，适合演讲",
+      "recommended": true
+    },
+    {
+      "id": "am_adam",
+      "label": "Adam",
+      "engine": "kokoro",
+      "gender": "male",
+      "description": "标准美音，吐字清楚"
+    },
+    {
+      "id": "am_fenrir",
+      "label": "Fenrir",
+      "engine": "kokoro",
+      "gender": "male",
+      "description": "有磁性，语气有起伏"
+    },
+    {
+      "id": "am_puck",
+      "label": "Puck",
+      "engine": "kokoro",
+      "gender": "male",
+      "description": "活泼明快，偏口语"
+    },
+    {
+      "id": "am_onyx",
+      "label": "Onyx",
+      "engine": "kokoro",
+      "gender": "male",
+      "description": "深沉低声，氛围感强"
+    },
+    {
+      "id": "en-US-AriaNeural",
+      "engine": "edge",
+      "label": "Aria",
+      "gender": "female",
+      "description": "自然亲切，全能型",
+      "recommended": true
+    },
+    {
+      "id": "en-US-JennyNeural",
+      "engine": "edge",
+      "label": "Jenny",
+      "gender": "female",
+      "description": "清晰标准，适合教材"
+    },
+    {
+      "id": "en-US-EmmaNeural",
+      "engine": "edge",
+      "label": "Emma",
+      "gender": "female",
+      "description": "年轻明亮，口语感强"
+    },
+    {
+      "id": "en-US-AndrewNeural",
+      "engine": "edge",
+      "label": "Andrew",
+      "gender": "male",
+      "description": "沉稳自然，播客风",
+      "recommended": true
+    },
+    {
+      "id": "en-US-BrianNeural",
+      "engine": "edge",
+      "label": "Brian",
+      "gender": "male",
+      "description": "轻松随意，日常对话"
+    },
+    {
+      "id": "en-US-GuyNeural",
+      "engine": "edge",
+      "label": "Guy",
+      "gender": "male",
+      "description": "新闻播报，字正腔圆"
+    },
+    {
+      "id": "Samantha",
+      "engine": "say",
+      "label": "Samantha",
+      "gender": "female",
+      "description": "系统默认女声，最快",
+      "recommended": true
+    },
+    {
+      "id": "Kathy",
+      "engine": "say",
+      "label": "Kathy",
+      "gender": "female",
+      "description": "轻快女声"
+    },
+    {
+      "id": "Ralph",
+      "engine": "say",
+      "label": "Ralph",
+      "gender": "male",
+      "description": "清楚男声"
+    },
+    {
+      "id": "Fred",
+      "engine": "say",
+      "label": "Fred",
+      "gender": "male",
+      "description": "老式机械男声"
+    }
+  ],
+  "sampleText": "Learning English is a journey, not a race. Every day, try to listen closely, repeat aloud, and notice the rhythm of natural American speech. Small steps lead to confident conversations.",
+  "samples": [
+    {
+      "label": "日常问候",
+      "text": "Hey, how's it going? I haven't seen you in ages. What have you been up to lately?"
+    },
+    {
+      "label": "咖啡点单",
+      "text": "Hi, could I get a medium latte with oat milk, please? And could you make it extra hot? Thanks a lot."
+    },
+    {
+      "label": "面试自我介绍",
+      "text": "Good morning. My name is Alex Chen, and I'm a product designer with five years of experience building mobile apps. I'm really excited about this opportunity."
+    },
+    {
+      "label": "旅行问路",
+      "text": "Excuse me, sorry to bother you. Could you tell me how to get to the train station from here? Is it within walking distance?"
+    }
+  ],
+  "dialogueSamples": [
+    {
+      "label": "咖啡点单",
+      "script": "A: Hi, could I get a medium latte with oat milk, please?\nB: Sure. Would you like it hot or iced?\nA: Iced, please. And could you make it a little less sweet?\nB: No problem. Anything else for you today?\nA: That's all, thanks. How much is it?"
+    },
+    {
+      "label": "面试问答",
+      "script": "A: Good morning. Thanks for coming in today. Could you tell me a little about yourself?\nB: Of course. My name is Alex Chen, and I'm a product designer with five years of experience.\nA: What made you interested in this role?\nB: I've always wanted to work on products that help people learn faster.\nA: Great. Do you have any questions for us?"
+    },
+    {
+      "label": "机场值机",
+      "script": "A: Good afternoon. May I see your passport and booking confirmation, please?\nB: Here you are. I'm flying to New York at four thirty.\nA: Would you like a window seat or an aisle seat?\nB: An aisle seat, please. I prefer to stretch my legs.\nA: All set. Your gate is B12, and boarding starts at three fifty."
+    },
+    {
+      "label": "朋友闲聊",
+      "script": "A: Hey! Long time no see. How have you been?\nB: Pretty good, thanks. Work has been busy, but I can't complain.\nA: Same here. Do you want to grab a coffee this weekend?\nB: I'd love to. How about Saturday morning?\nA: Perfect. Let's meet at the usual place around ten."
+    }
+  ]
+}

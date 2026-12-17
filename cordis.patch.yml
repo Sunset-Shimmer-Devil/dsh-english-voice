@@ -1,0 +1,5 @@
+- insert:
+    - id: english-voice
+      name: dsh-english-voice
+      config:
+        root: !!js dshHomePath('english-voice')
